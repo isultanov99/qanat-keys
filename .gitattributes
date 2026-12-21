@@ -1,0 +1,4 @@
+*.klc -text
+*.png binary
+*.zip binary
+*.md text eol=lf

@@ -1,0 +1,42 @@
+[
+  {
+    "key": "A",
+    "altgr": "ä",
+    "shift_altgr": "Ä"
+  },
+  {
+    "key": "O",
+    "altgr": "ö",
+    "shift_altgr": "Ö"
+  },
+  {
+    "key": "U",
+    "altgr": "ü",
+    "shift_altgr": "Ü"
+  },
+  {
+    "key": "C",
+    "altgr": "ç",
+    "shift_altgr": "Ç"
+  },
+  {
+    "key": "S",
+    "altgr": "ş",
+    "shift_altgr": "Ş"
+  },
+  {
+    "key": "G",
+    "altgr": "ğ",
+    "shift_altgr": "Ğ"
+  },
+  {
+    "key": "N",
+    "altgr": "ñ",
+    "shift_altgr": "Ñ"
+  },
+  {
+    "key": "I",
+    "altgr": "ı",
+    "shift_altgr": "İ"
+  }
+]

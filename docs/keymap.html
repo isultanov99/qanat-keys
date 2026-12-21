@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qanat Keys — схема клавиш / key guide</title>
+<style>
+:root {color-scheme:dark; font-family:"Segoe UI",Arial,sans-serif; background:#121619; color:#e9edf0;}
+* {box-sizing:border-box} body {margin:0;padding:32px 20px 48px} main {max-width:1120px;margin:auto}
+.top {display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;margin:0 16px 22px}
+h1 {font-size:25px;margin:0 0 6px} p {line-height:1.6;color:#adb7c1;margin:0;max-width:760px}
+.controls {display:flex;padding:5px;border:1px solid #424c56;background:#1b1f23;border-radius:14px;gap:5px}
+button {font:inherit;font-size:14px;font-weight:600;color:#cbd3da;background:transparent;border:0;border-radius:9px;padding:11px 15px;cursor:pointer}
+button[aria-pressed="true"] {background:#365953;color:#c5fff6}button:focus-visible,a:focus-visible {outline:3px solid #f1bd6b;outline-offset:4px}
+.frame {border:1px solid #303940;border-radius:29px;overflow:hidden;background:#1b1f23}svg {width:100%;height:auto;display:block}
+.note {padding:22px 16px 0;display:grid;grid-template-columns:1fr 1fr;gap:22px}a {color:#75dfd4}
+.note strong{color:#e9edf0} .status{font-size:13px;margin:12px 16px 0} footer{margin:24px 16px 0;display:flex;gap:20px;flex-wrap:wrap;font-size:14px}
+@media(max-width:650px){body{padding:20px 10px}.top{gap:14px;margin:0 6px 18px}.frame{overflow:auto;border-radius:20px}svg{min-width:720px}.note{grid-template-columns:1fr;padding:18px 6px 0}footer{margin-left:6px}.status{margin-left:6px}}
+@media print{body{background:white;color:black;padding:0}.top p,.note p{color:#333}.controls,footer,.status{display:none}main{max-width:100%}.frame{border:0}svg{min-width:0}.note strong{color:black}}
+</style></head><body><main>
+<div class="top"><div><h1>Буквы под рукой</h1><p>Qanat Keys · две раскладки Windows / two Windows layouts</p></div>
+<div class="controls" role="group" aria-label="Слой / modifier layer">
+<button id="lower" aria-pressed="false" type="button">AltGr</button><button id="upper" aria-pressed="true" type="button">Shift + AltGr</button></div></div>
+<div class="frame"><svg xmlns="http://www.w3.org/2000/svg" width="1120" height="888" viewBox="0 0 1120 888" role="img" aria-labelledby="title desc">
+<title id="title">Qanat Keys — Shift + AltGr</title>
+<desc id="desc">Two separate layouts: Tatar Cyrillic on Russian YCUKEN and Tatar Latin on US QWERTY. White: ordinary key legends; teal: Tatar Cyrillic; gold: Tatar Latin. Caps Lock off.</desc>
+<style>text { font-family: "Segoe UI", "DejaVu Sans", Arial, sans-serif; } .base { fill:#e9edf0; font-size:22px; font-weight:600; } .extra { font-size:26px; font-weight:600; } .muted { fill:#a1aab3; font-size:13px; letter-spacing:1.7px; } </style>
+<rect width="1120" height="888" rx="28" fill="#1b1f23"/>
+<text x="53" y="43" fill="#f5f7f8" font-size="23" font-weight="650">Qanat Keys</text>
+<text x="207" y="43" fill="#9aa5af" font-size="15">Tatar letters · two familiar layouts</text>
+<rect x="889" y="20" width="178" height="34" rx="17" fill="#263c3d"/>
+<text x="978" y="42" fill="#6de2d6" text-anchor="middle" font-size="15" font-weight="600">Shift + AltGr</text>
+<text class="muted" x="53" y="85">CYRILLIC / TATALTGR</text>
+<text class="muted" x="225" y="293">LATIN / LATALTGR</text>
+<g data-key="E" data-layout="cyrl">
+<rect x="53" y="106" width="154" height="154" rx="18" fill="#30363c" stroke="#59616a"/>
+<text class="base" x="68" y="140">E</text>
+<text class="base" x="192" y="240" text-anchor="end">У</text>
+<text class="extra" data-output="E" x="68" y="240" text-anchor="start" fill="#5ed8cc">Ү</text>
+</g>
+<g data-key="Y" data-layout="cyrl">
+<rect x="225" y="106" width="154" height="154" rx="18" fill="#30363c" stroke="#59616a"/>
+<text class="base" x="240" y="140">Y</text>
+<text class="base" x="364" y="240" text-anchor="end">Н</text>
+<text class="extra" data-output="Y" x="240" y="240" text-anchor="start" fill="#5ed8cc">Ң</text>
+</g>
+<g data-key="[" data-layout="cyrl">
+<rect x="397" y="106" width="154" height="154" rx="18" fill="#30363c" stroke="#59616a"/>
+<text class="base" x="412" y="140">[</text>
+<text class="base" x="536" y="240" text-anchor="end">Х</text>
+<text class="extra" data-output="[" x="412" y="240" text-anchor="start" fill="#5ed8cc">Һ</text>
+</g>
+<g data-key="F" data-layout="cyrl">
+<rect x="569" y="106" width="154" height="154" rx="18" fill="#30363c" stroke="#59616a"/>
+<text class="base" x="584" y="140">F</text>
+<text class="base" x="708" y="240" text-anchor="end">А</text>
+<text class="extra" data-output="F" x="584" y="240" text-anchor="start" fill="#5ed8cc">Ә</text>
+</g>
+<g data-key="J" data-layout="cyrl">
+<rect x="741" y="106" width="154" height="154" rx="18" fill="#30363c" stroke="#59616a"/>
+<text class="base" x="756" y="140">J</text>
+<text class="base" x="880" y="240" text-anchor="end">О</text>
+<text class="extra" data-output="J" x="756" y="240" text-anchor="start" fill="#5ed8cc">Ө</text>
+</g>
+<g data-key=";" data-layout="cyrl">
+<rect x="913" y="106" width="154" height="154" rx="18" fill="#30363c" stroke="#59616a"/>
+<text class="base" x="928" y="140">;</text>
+<text class="base" x="1052" y="240" text-anchor="end">Ж</text>
+<text class="extra" data-output=";" x="928" y="240" text-anchor="start" fill="#5ed8cc">Җ</text>
+</g>
+<g data-key="C" data-layout="latn">
+<rect x="225" y="314" width="154" height="154" rx="18" fill="#30363c" stroke="#59616a"/>
+<text class="base" x="240" y="348">C</text>
+<text class="base" x="364" y="448" text-anchor="end">С</text>
+<text class="extra" data-output="C" x="364" y="348" text-anchor="end" fill="#f1bd6b">Ç</text>
+</g>
+<g data-key="G" data-layout="latn">
+<rect x="397" y="314" width="154" height="154" rx="18" fill="#30363c" stroke="#59616a"/>
+<text class="base" x="412" y="348">G</text>
+<text class="base" x="536" y="448" text-anchor="end">П</text>
+<text class="extra" data-output="G" x="536" y="348" text-anchor="end" fill="#f1bd6b">Ğ</text>
+</g>
+<g data-key="S" data-layout="latn">
+<rect x="569" y="314" width="154" height="154" rx="18" fill="#30363c" stroke="#59616a"/>
+<text class="base" x="584" y="348">S</text>
+<text class="base" x="708" y="448" text-anchor="end">Ы</text>
+<text class="extra" data-output="S" x="708" y="348" text-anchor="end" fill="#f1bd6b">Ş</text>
+</g>
+<g data-key="N" data-layout="latn">
+<rect x="741" y="314" width="154" height="154" rx="18" fill="#30363c" stroke="#59616a"/>
+<text class="base" x="756" y="348">N</text>
+<text class="base" x="880" y="448" text-anchor="end">Т</text>
+<text class="extra" data-output="N" x="880" y="348" text-anchor="end" fill="#f1bd6b">Ñ</text>
+</g>
+<g data-key="A" data-layout="latn">
+<rect x="225" y="488" width="154" height="154" rx="18" fill="#30363c" stroke="#59616a"/>
+<text class="base" x="240" y="522">A</text>
+<text class="base" x="364" y="622" text-anchor="end">Ф</text>
+<text class="extra" data-output="A" x="364" y="522" text-anchor="end" fill="#f1bd6b">Ä</text>
+</g>
+<g data-key="O" data-layout="latn">
+<rect x="397" y="488" width="154" height="154" rx="18" fill="#30363c" stroke="#59616a"/>
+<text class="base" x="412" y="522">O</text>
+<text class="base" x="536" y="622" text-anchor="end">Щ</text>
+<text class="extra" data-output="O" x="536" y="522" text-anchor="end" fill="#f1bd6b">Ö</text>
+</g>
+<g data-key="U" data-layout="latn">
+<rect x="569" y="488" width="154" height="154" rx="18" fill="#30363c" stroke="#59616a"/>
+<text class="base" x="584" y="522">U</text>
+<text class="base" x="708" y="622" text-anchor="end">Г</text>
+<text class="extra" data-output="U" x="708" y="522" text-anchor="end" fill="#f1bd6b">Ü</text>
+</g>
+<g data-key="I" data-layout="latn">
+<rect x="741" y="488" width="154" height="154" rx="18" fill="#30363c" stroke="#59616a"/>
+<text class="base" x="756" y="522">I</text>
+<text class="base" x="880" y="622" text-anchor="end">Ш</text>
+<text class="extra" data-output="I" x="880" y="522" text-anchor="end" fill="#f1bd6b">İ</text>
+</g>
+<path d="M37 673H1083" stroke="#414a53"/>
+<circle cx="343" cy="707" r="7" fill="#e9edf0"/><text x="359" y="713" fill="#e9edf0" font-size="17">EN / RU</text>
+<circle cx="502" cy="707" r="7" fill="#f1bd6b"/><text x="518" y="713" fill="#f1bd6b" font-size="17">TT Latin</text>
+<circle cx="666" cy="707" r="7" fill="#5ed8cc"/><text x="682" y="713" fill="#5ed8cc" font-size="17">TT Cyrillic</text>
+
+<g class="i-example">
+<rect x="53" y="736" width="240" height="108" rx="15" fill="#262c32" stroke="#49535e"/>
+<text x="173" y="789" text-anchor="middle" fill="#e9edf0" font-size="42" font-weight="650">i</text>
+<text x="173" y="823" text-anchor="middle" fill="#e9edf0" font-size="17" font-weight="600">I</text>
+</g>
+<g class="i-example">
+<rect x="311" y="736" width="240" height="108" rx="15" fill="#262c32" stroke="#49535e"/>
+<text x="431" y="789" text-anchor="middle" fill="#e9edf0" font-size="42" font-weight="650">I</text>
+<text x="431" y="823" text-anchor="middle" fill="#e9edf0" font-size="17" font-weight="600">Shift + I</text>
+</g>
+<g class="i-example">
+<rect x="569" y="736" width="240" height="108" rx="15" fill="#383024" stroke="#9c7843"/>
+<text x="689" y="789" text-anchor="middle" fill="#f1bd6b" font-size="42" font-weight="650">ı</text>
+<text x="689" y="823" text-anchor="middle" fill="#f1bd6b" font-size="17" font-weight="600">AltGr + I</text>
+</g>
+<g class="i-example">
+<rect x="827" y="736" width="240" height="108" rx="15" fill="#383024" stroke="#9c7843"/>
+<text x="947" y="789" text-anchor="middle" fill="#f1bd6b" font-size="42" font-weight="650">İ</text>
+<text x="947" y="823" text-anchor="middle" fill="#f1bd6b" font-size="17" font-weight="600">Shift + AltGr + I</text>
+</g>
+<text x="560" y="871" text-anchor="middle" fill="#aab3bd" font-size="15">С точкой / dotted: i, İ · Без точки / dotless: ı, I</text>
+</svg></div>
+<p class="status" id="status" role="status" aria-live="polite">Shift + AltGr · Caps Lock выключен / off</p>
+<div class="note"><p><strong>Как читать схему.</strong> Белые буквы — маркировка US и русской клавиатуры. Бирюзовые появляются в <strong>TatAltGr</strong>, золотые — в <strong>LatAltGr</strong>. AltGr — правый Alt. Это две отдельные раскладки: выбирайте нужную через Win + пробел.</p>
+<p><strong>Клавиша I.</strong> Обычные i и I уже есть в US QWERTY. AltGr добавляет ı, Shift + AltGr — İ. Пары алфавита: i/İ с точкой, ı/I без точки. На AltGr вынесены два недостающих символа.</p></div>
+<div class="note"><p><strong>Read the guide.</strong> White: US/Russian key legends. Teal: the TatAltGr Cyrillic layout. Gold: the LatAltGr Latin layout. AltGr is right Alt; select the appropriate layout using Win + Space.</p>
+<p><strong>Unassigned AltGr keys are empty.</strong> The guide shows all extra-letter bindings. Other keys do not repeat their ordinary characters on the AltGr layer. The examples assume Caps Lock is off.</p></div>
+<noscript><p class="status">JavaScript выключен: показан Shift + AltGr. / JavaScript is disabled: showing Shift + AltGr.</p></noscript>
+<footer><a href="../README.ru.md">Инструкция / README</a><a id="download" href="../assets/keymap.svg" download>Скачать SVG / download</a><a href="../LICENSE">MIT · diagram &amp; code</a></footer>
+</main><script>
+const keys=[{"key": "E", "ru": "У", "low": "ү", "high": "Ү", "kind": "cyrl", "x": 53, "y": 106}, {"key": "Y", "ru": "Н", "low": "ң", "high": "Ң", "kind": "cyrl", "x": 225, "y": 106}, {"key": "[", "ru": "Х", "low": "һ", "high": "Һ", "kind": "cyrl", "x": 397, "y": 106}, {"key": "F", "ru": "А", "low": "ә", "high": "Ә", "kind": "cyrl", "x": 569, "y": 106}, {"key": "J", "ru": "О", "low": "ө", "high": "Ө", "kind": "cyrl", "x": 741, "y": 106}, {"key": ";", "ru": "Ж", "low": "җ", "high": "Җ", "kind": "cyrl", "x": 913, "y": 106}, {"key": "C", "ru": "С", "low": "ç", "high": "Ç", "kind": "latn", "x": 225, "y": 314}, {"key": "G", "ru": "П", "low": "ğ", "high": "Ğ", "kind": "latn", "x": 397, "y": 314}, {"key": "S", "ru": "Ы", "low": "ş", "high": "Ş", "kind": "latn", "x": 569, "y": 314}, {"key": "N", "ru": "Т", "low": "ñ", "high": "Ñ", "kind": "latn", "x": 741, "y": 314}, {"key": "A", "ru": "Ф", "low": "ä", "high": "Ä", "kind": "latn", "x": 225, "y": 488}, {"key": "O", "ru": "Щ", "low": "ö", "high": "Ö", "kind": "latn", "x": 397, "y": 488}, {"key": "U", "ru": "Г", "low": "ü", "high": "Ü", "kind": "latn", "x": 569, "y": 488}, {"key": "I", "ru": "Ш", "low": "ı", "high": "İ", "kind": "latn", "x": 741, "y": 488}];
+const nodes=[...document.querySelectorAll('[data-output]')];
+function select(upper){
+ const mode=upper?'Shift + AltGr':'AltGr';
+ for(const node of nodes){const key=keys.find(k=>k.key===node.dataset.output);node.textContent=upper?key.high:key.low;}
+ document.getElementById('upper').setAttribute('aria-pressed',String(upper));
+ document.getElementById('lower').setAttribute('aria-pressed',String(!upper));
+ document.querySelector('svg #title').textContent='Qanat Keys — '+mode;
+ document.querySelector('svg text[x="978"]').textContent=mode;
+ document.getElementById('status').textContent=mode+' · Caps Lock выключен / off';
+ document.getElementById('download').href=upper?'../assets/keymap.svg':'../assets/keymap-lowercase.svg';
+}
+document.getElementById('lower').addEventListener('click',()=>select(false));
+document.getElementById('upper').addEventListener('click',()=>select(true));
+</script></body></html>
